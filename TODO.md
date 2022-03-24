@@ -1,0 +1,1 @@
+* Add RPC support for Tx queries. See lens/client/query/querier.go
